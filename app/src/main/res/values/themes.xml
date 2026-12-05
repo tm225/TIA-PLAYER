@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.Tia" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:statusBarColor">@color/bg</item>
+        <item name="android:navigationBarColor">@color/bg</item>
+        <item name="colorAccent">@color/orange</item>
+        <item name="colorPrimary">@color/green</item>
+        <item name="colorPrimaryDark">@color/bg</item>
+    </style>
+</resources>
