@@ -10,19 +10,35 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
+      - name: Préparer le projet (zip ou fichiers)
+        run: |
+          if [ -f settings.gradle.kts ]; then
+            P=.
+          else
+            Z=$(ls *.zip | head -1)
+            unzip -q "$Z" -d /tmp/proj
+            P=$(dirname "$(find /tmp/proj -name settings.gradle.kts | head -1)")
+          fi
+          echo "PROJ=$P" >> "$GITHUB_ENV"
+          echo "Projet trouvé dans : $P"
+
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: '17'
+
       - uses: gradle/actions/setup-gradle@v3
         with:
           gradle-version: '8.7'
+
       - name: Compiler les APK
-        run: gradle assembleDebug assembleRelease --no-daemon --stacktrace
+        run: gradle -p "$PROJ" assembleDebug assembleRelease --no-daemon --stacktrace
+
       - name: Publier les APK
         uses: actions/upload-artifact@v4
         with:
           name: TIA-LECTEUR-VIDEO-APK
           path: |
-            app/build/outputs/apk/debug/app-debug.apk
-            app/build/outputs/apk/release/app-release.apk
+            ${{ env.PROJ }}/app/build/outputs/apk/debug/app-debug.apk
+            ${{ env.PROJ }}/app/build/outputs/apk/release/app-release.apk
