@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory app:title="Apparence" app:iconSpaceReserved="false">
+        <ListPreference app:key="theme" app:title="Thème" app:entries="@array/theme_names" app:entryValues="@array/theme_values" app:defaultValue="ivoire" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+        <ListPreference app:key="view" app:title="Mode d’affichage" app:entries="@array/view_names" app:entryValues="@array/view_values" app:defaultValue="liste" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+        <ListPreference app:key="sort" app:title="Trier par" app:entries="@array/sort_names" app:entryValues="@array/sort_values" app:defaultValue="date" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+        <ListPreference app:key="mindur" app:title="Durée minimale affichée" app:entries="@array/mindur_names" app:entryValues="@array/mindur_values" app:defaultValue="0" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="Lecture" app:iconSpaceReserved="false">
+        <SwitchPreferenceCompat app:key="autoplay" app:title="Lancer la lecture à l’ouverture" app:defaultValue="true" app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat app:key="resume" app:title="Reprendre là où je me suis arrêté" app:defaultValue="true" app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat app:key="autonext" app:title="Passer à la vidéo suivante automatiquement" app:defaultValue="true" app:iconSpaceReserved="false" />
+        <ListPreference app:key="repeat" app:title="Répétition" app:entries="@array/repeat_names" app:entryValues="@array/repeat_values" app:defaultValue="off" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+        <ListPreference app:key="speed" app:title="Vitesse par défaut" app:entries="@array/speed_names" app:entryValues="@array/speed_values" app:defaultValue="1.0" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+        <ListPreference app:key="seek" app:title="Saut avant / arrière" app:entries="@array/seek_names" app:entryValues="@array/seek_values" app:defaultValue="10" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="Écran et gestes" app:iconSpaceReserved="false">
+        <SwitchPreferenceCompat app:key="fullstart" app:title="Plein écran au lancement" app:summary="Masque la barre d’état et les boutons du téléphone" app:defaultValue="true" app:iconSpaceReserved="false" />
+        <ListPreference app:key="orientation" app:title="Orientation du lecteur" app:entries="@array/orient_names" app:entryValues="@array/orient_values" app:defaultValue="auto" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+        <ListPreference app:key="resize" app:title="Format de l’image" app:entries="@array/resize_names" app:entryValues="@array/resize_values" app:defaultValue="fit" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat app:key="gestures" app:title="Gestes tactiles" app:summary="Glisser à gauche : luminosité, à droite : volume, double toucher : avancer, reculer ou pause" app:defaultValue="true" app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat app:key="keepon" app:title="Garder l’écran allumé" app:defaultValue="true" app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="Audio et sous-titres" app:iconSpaceReserved="false">
+        <SwitchPreferenceCompat app:key="noisy" app:title="Pause si les écouteurs sont débranchés" app:defaultValue="true" app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat app:key="focus" app:title="Gérer le focus audio" app:summary="Met en pause lors d’un appel ou d’une autre application audio" app:defaultValue="true" app:iconSpaceReserved="false" />
+        <ListPreference app:key="subsize" app:title="Taille des sous-titres" app:entries="@array/sub_names" app:entryValues="@array/sub_values" app:defaultValue="0.0533" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="Sécurité" app:iconSpaceReserved="false">
+        <Preference app:key="vault" app:title="Ouvrir le coffre codé" app:summary="Vidéos protégées par un code" app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat app:key="bio" app:title="Déverrouiller le coffre par empreinte" app:defaultValue="false" app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="Divers" app:iconSpaceReserved="false">
+        <Preference app:key="reset" app:title="Réinitialiser les réglages" app:summary="Le code du coffre et les vidéos du coffre ne sont pas touchés" app:iconSpaceReserved="false" />
+        <Preference app:key="about" app:title="À propos" app:summary="TIA LECTEUR VIDEO 2.0 – lecteur vidéo hors ligne" app:selectable="false" app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+</PreferenceScreen>

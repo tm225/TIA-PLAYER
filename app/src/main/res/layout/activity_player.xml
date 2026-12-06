@@ -1,15 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:background="#000000">
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="#000000">
 
-    <androidx.media3.ui.PlayerView
-        android:id="@+id/player_view"
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        app:resize_mode="fit"
-        app:show_buffering="when_playing"
-        app:use_controller="true" />
+    <androidx.media3.ui.PlayerView android:id="@+id/player_view" android:layout_width="match_parent" android:layout_height="match_parent"
+        app:resize_mode="fit" app:show_buffering="when_playing" app:use_controller="true" />
+
+    <LinearLayout android:id="@+id/topBar" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:background="@drawable/bg_topbar" android:gravity="center_vertical" android:orientation="horizontal" android:visibility="gone">
+        <TextView android:id="@+id/btnBack" android:layout_width="wrap_content" android:layout_height="wrap_content" android:padding="12dp" android:textColor="#FFFFFF" android:textSize="15sp" android:textStyle="bold" android:text="←" />
+        <TextView android:id="@+id/vTitle" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:ellipsize="end"
+            android:maxLines="1" android:textColor="#FFFFFF" android:textSize="15sp" android:textStyle="bold" />
+        <TextView android:id="@+id/btnSpeed" android:layout_width="wrap_content" android:layout_height="wrap_content" android:padding="12dp" android:textColor="#FFFFFF" android:textSize="15sp" android:textStyle="bold" android:text="1×" />
+        <TextView android:id="@+id/btnResize" android:layout_width="wrap_content" android:layout_height="wrap_content" android:padding="12dp" android:textColor="#FFFFFF" android:textSize="15sp" android:textStyle="bold" android:text="Ajuster" />
+        <TextView android:id="@+id/btnRotate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:padding="12dp" android:textColor="#FFFFFF" android:textSize="15sp" android:textStyle="bold" android:text="⟳" />
+        <TextView android:id="@+id/btnFull" android:layout_width="wrap_content" android:layout_height="wrap_content" android:padding="12dp" android:textColor="#FFFFFF" android:textSize="15sp" android:textStyle="bold" android:text="⛶" />
+    </LinearLayout>
+
+    <TextView android:id="@+id/indicator" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center"
+        android:background="@drawable/bg_badge" android:paddingStart="16dp" android:paddingEnd="16dp" android:paddingTop="8dp" android:paddingBottom="8dp"
+        android:textColor="#FFFFFF" android:textSize="18sp" android:visibility="gone" />
 </FrameLayout>

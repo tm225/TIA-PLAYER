@@ -1,0 +1,10 @@
+<resources>
+    <attr name="tiaBg" format="color" />
+    <attr name="tiaSurface" format="color" />
+    <attr name="tiaSurface2" format="color" />
+    <attr name="tiaStroke" format="color" />
+    <attr name="tiaText" format="color" />
+    <attr name="tiaMuted" format="color" />
+    <attr name="tiaAccent" format="color" />
+    <attr name="tiaOnAccent" format="color" />
+</resources>

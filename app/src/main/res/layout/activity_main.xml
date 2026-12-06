@@ -1,124 +1,55 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:background="@color/bg"
-    android:fitsSystemWindows="true"
-    android:orientation="vertical">
-
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="6dp"
-        android:orientation="horizontal">
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="?attr/tiaBg" android:fitsSystemWindows="true" android:orientation="vertical">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="6dp" android:orientation="horizontal">
         <View android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@color/orange" />
         <View android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@color/white" />
         <View android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@color/green" />
     </LinearLayout>
 
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:gravity="center_vertical"
-        android:orientation="horizontal"
-        android:padding="16dp">
-
-        <LinearLayout
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:orientation="vertical">
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="@string/app_name"
-                android:textColor="@color/white"
-                android:textSize="21sp"
-                android:textStyle="bold" />
-            <TextView
-                android:id="@+id/count"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="2dp"
-                android:textColor="@color/muted"
-                android:textSize="13sp" />
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:id="@+id/headerNormal" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="center_vertical" android:orientation="horizontal" android:padding="16dp">
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/app_name"
+                    android:textColor="?attr/tiaText" android:textSize="21sp" android:textStyle="bold" />
+                <TextView android:id="@+id/count" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp" android:textColor="?attr/tiaMuted" android:textSize="13sp" />
+            </LinearLayout>
+            <TextView android:id="@+id/menuBtn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="☰  Menu" android:background="@drawable/bg_btn" android:paddingStart="12dp" android:paddingEnd="12dp" android:paddingTop="9dp" android:paddingBottom="9dp" android:textColor="?attr/tiaOnAccent" android:textStyle="bold" android:textSize="13sp" />
         </LinearLayout>
 
-        <TextView
-            android:id="@+id/refresh"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:background="@drawable/bg_btn"
-            android:paddingStart="14dp"
-            android:paddingTop="9dp"
-            android:paddingEnd="14dp"
-            android:paddingBottom="9dp"
-            android:text="Actualiser"
-            android:textColor="#1A0E00"
-            android:textStyle="bold" />
-    </LinearLayout>
+        <LinearLayout android:id="@+id/selBar" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="center_vertical" android:orientation="horizontal" android:padding="12dp" android:visibility="gone">
+            <TextView android:id="@+id/selCount" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                android:textColor="?attr/tiaText" android:textSize="14sp" android:textStyle="bold" />
+            <TextView android:id="@+id/selAll" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="6dp" android:text="Tout" android:background="@drawable/bg_btn" android:paddingStart="12dp" android:paddingEnd="12dp" android:paddingTop="9dp" android:paddingBottom="9dp" android:textColor="?attr/tiaOnAccent" android:textStyle="bold" android:textSize="13sp" />
+            <TextView android:id="@+id/selVault" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="6dp" android:text="Coffre" android:background="@drawable/bg_btn" android:paddingStart="12dp" android:paddingEnd="12dp" android:paddingTop="9dp" android:paddingBottom="9dp" android:textColor="?attr/tiaOnAccent" android:textStyle="bold" android:textSize="13sp" />
+            <TextView android:id="@+id/selDel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="6dp" android:text="Supprimer" android:background="@drawable/bg_btn" android:paddingStart="12dp" android:paddingEnd="12dp" android:paddingTop="9dp" android:paddingBottom="9dp" android:textColor="?attr/tiaOnAccent" android:textStyle="bold" android:textSize="13sp" />
+            <TextView android:id="@+id/selCancel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="✕" android:background="@drawable/bg_btn" android:paddingStart="12dp" android:paddingEnd="12dp" android:paddingTop="9dp" android:paddingBottom="9dp" android:textColor="?attr/tiaOnAccent" android:textStyle="bold" android:textSize="13sp" />
+        </LinearLayout>
+    </FrameLayout>
 
-    <EditText
-        android:id="@+id/search"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginStart="16dp"
-        android:layout_marginEnd="16dp"
-        android:background="@drawable/bg_search"
-        android:hint="Rechercher une vidéo"
-        android:inputType="text"
-        android:maxLines="1"
-        android:padding="12dp"
-        android:textColor="@color/white"
-        android:textColorHint="@color/muted" />
+    <EditText android:id="@+id/search" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginStart="16dp" android:layout_marginEnd="16dp" android:background="@drawable/bg_search"
+        android:hint="Rechercher une vidéo" android:inputType="text" android:maxLines="1" android:padding="12dp"
+        android:textColor="?attr/tiaText" android:textColorHint="?attr/tiaMuted" />
 
-    <Spinner
-        android:id="@+id/folders"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginStart="12dp"
-        android:layout_marginTop="6dp"
-        android:layout_marginEnd="12dp"
-        android:popupBackground="@color/surface" />
+    <Spinner android:id="@+id/folders" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginStart="12dp" android:layout_marginTop="6dp" android:layout_marginEnd="12dp"
+        android:popupBackground="?attr/tiaSurface" />
 
-    <FrameLayout
-        android:layout_width="match_parent"
-        android:layout_height="0dp"
-        android:layout_weight="1">
-
-        <androidx.recyclerview.widget.RecyclerView
-            android:id="@+id/list"
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:clipToPadding="false"
-            android:paddingBottom="16dp" />
-
-        <LinearLayout
-            android:id="@+id/emptyBox"
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:gravity="center"
-            android:orientation="vertical"
-            android:padding="32dp"
-            android:visibility="gone">
-            <TextView
-                android:id="@+id/emptyText"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:gravity="center"
-                android:textColor="@color/muted"
-                android:textSize="15sp" />
-            <Button
-                android:id="@+id/grant"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="16dp"
-                android:background="@drawable/bg_btn"
-                android:paddingStart="20dp"
-                android:paddingEnd="20dp"
-                android:text="Autoriser l’accès aux vidéos"
-                android:textAllCaps="false"
-                android:textColor="#1A0E00"
-                android:textStyle="bold" />
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/list" android:layout_width="match_parent"
+            android:layout_height="match_parent" android:clipToPadding="false" android:paddingBottom="16dp" />
+        <LinearLayout android:id="@+id/emptyBox" android:layout_width="match_parent" android:layout_height="match_parent"
+            android:gravity="center" android:orientation="vertical" android:padding="32dp" android:visibility="gone">
+            <TextView android:id="@+id/emptyText" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:gravity="center" android:textColor="?attr/tiaMuted" android:textSize="15sp" />
+            <Button android:id="@+id/grant" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="16dp" android:background="@drawable/bg_btn" android:paddingStart="20dp" android:paddingEnd="20dp"
+                android:text="Autoriser l’accès aux vidéos" android:textAllCaps="false" android:textColor="?attr/tiaOnAccent" android:textStyle="bold" />
         </LinearLayout>
     </FrameLayout>
 </LinearLayout>

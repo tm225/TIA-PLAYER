@@ -23,6 +23,9 @@
             </intent-filter>
         </activity>
 
+        <activity android:name=".SettingsActivity" android:exported="false" />
+        <activity android:name=".VaultActivity" android:exported="false" />
+
         <activity
             android:name=".PlayerActivity"
             android:exported="true"

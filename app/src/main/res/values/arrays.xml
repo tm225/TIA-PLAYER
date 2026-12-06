@@ -1,0 +1,62 @@
+<resources>
+    <string-array name="theme_names">
+        <item>Côte d’Ivoire (vert)</item><item>Nuit (noir)</item><item>Lagune (bleu)</item><item>Savane (brun)</item><item>Clair (blanc)</item>
+    </string-array>
+    <string-array name="theme_values">
+        <item>ivoire</item><item>nuit</item><item>lagune</item><item>savane</item><item>clair</item>
+    </string-array>
+    <string-array name="view_names">
+        <item>Liste</item><item>Liste compacte</item><item>Grille</item>
+    </string-array>
+    <string-array name="view_values">
+        <item>liste</item><item>compact</item><item>grille</item>
+    </string-array>
+    <string-array name="sort_names">
+        <item>Plus récentes d’abord</item><item>Nom (A à Z)</item><item>Durée (longues d’abord)</item><item>Taille (grosses d’abord)</item>
+    </string-array>
+    <string-array name="sort_values">
+        <item>date</item><item>nom</item><item>duree</item><item>taille</item>
+    </string-array>
+    <string-array name="mindur_names">
+        <item>Toutes les vidéos</item><item>Plus de 10 secondes</item><item>Plus de 30 secondes</item><item>Plus d’1 minute</item>
+    </string-array>
+    <string-array name="mindur_values">
+        <item>0</item><item>10</item><item>30</item><item>60</item>
+    </string-array>
+    <string-array name="repeat_names">
+        <item>Aucune</item><item>Répéter la vidéo</item><item>Répéter la liste</item>
+    </string-array>
+    <string-array name="repeat_values">
+        <item>off</item><item>one</item><item>all</item>
+    </string-array>
+    <string-array name="speed_names">
+        <item>0,5×</item><item>0,75×</item><item>1×</item><item>1,25×</item><item>1,5×</item><item>2×</item>
+    </string-array>
+    <string-array name="speed_values">
+        <item>0.5</item><item>0.75</item><item>1.0</item><item>1.25</item><item>1.5</item><item>2.0</item>
+    </string-array>
+    <string-array name="seek_names">
+        <item>5 secondes</item><item>10 secondes</item><item>15 secondes</item><item>30 secondes</item>
+    </string-array>
+    <string-array name="seek_values">
+        <item>5</item><item>10</item><item>15</item><item>30</item>
+    </string-array>
+    <string-array name="orient_names">
+        <item>Automatique</item><item>Paysage</item><item>Portrait</item>
+    </string-array>
+    <string-array name="orient_values">
+        <item>auto</item><item>paysage</item><item>portrait</item>
+    </string-array>
+    <string-array name="resize_names">
+        <item>Ajuster</item><item>Remplir</item><item>Zoom</item>
+    </string-array>
+    <string-array name="resize_values">
+        <item>fit</item><item>fill</item><item>zoom</item>
+    </string-array>
+    <string-array name="sub_names">
+        <item>Petits</item><item>Normaux</item><item>Grands</item><item>Très grands</item>
+    </string-array>
+    <string-array name="sub_values">
+        <item>0.04</item><item>0.0533</item><item>0.07</item><item>0.09</item>
+    </string-array>
+</resources>

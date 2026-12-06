@@ -1,10 +1,92 @@
 <resources>
     <style name="Theme.Tia" parent="Theme.AppCompat.NoActionBar">
-        <item name="android:windowBackground">@color/bg</item>
-        <item name="android:statusBarColor">@color/bg</item>
-        <item name="android:navigationBarColor">@color/bg</item>
-        <item name="colorAccent">@color/orange</item>
-        <item name="colorPrimary">@color/green</item>
-        <item name="colorPrimaryDark">@color/bg</item>
+        <item name="tiaBg">#06201A</item>
+        <item name="tiaSurface">#0C2F24</item>
+        <item name="tiaSurface2">#123D2F</item>
+        <item name="tiaStroke">#1B4636</item>
+        <item name="tiaText">#F2F8F4</item>
+        <item name="tiaMuted">#9DB5A8</item>
+        <item name="tiaAccent">#F77F00</item>
+        <item name="tiaOnAccent">#1A0E00</item>
+        <item name="android:windowBackground">#06201A</item>
+        <item name="android:statusBarColor">#06201A</item>
+        <item name="android:navigationBarColor">#06201A</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="colorAccent">#F77F00</item>
+        <item name="colorPrimary">#F77F00</item>
+        <item name="colorPrimaryDark">#06201A</item>
+        <item name="preferenceTheme">@style/PreferenceThemeOverlay</item>
+    </style>
+    <style name="Theme.TiaNuit" parent="Theme.AppCompat.NoActionBar">
+        <item name="tiaBg">#000000</item>
+        <item name="tiaSurface">#121212</item>
+        <item name="tiaSurface2">#1E1E1E</item>
+        <item name="tiaStroke">#2A2A2A</item>
+        <item name="tiaText">#FFFFFF</item>
+        <item name="tiaMuted">#A0A0A0</item>
+        <item name="tiaAccent">#F77F00</item>
+        <item name="tiaOnAccent">#1A0E00</item>
+        <item name="android:windowBackground">#000000</item>
+        <item name="android:statusBarColor">#000000</item>
+        <item name="android:navigationBarColor">#000000</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="colorAccent">#F77F00</item>
+        <item name="colorPrimary">#F77F00</item>
+        <item name="colorPrimaryDark">#000000</item>
+        <item name="preferenceTheme">@style/PreferenceThemeOverlay</item>
+    </style>
+    <style name="Theme.TiaLagune" parent="Theme.AppCompat.NoActionBar">
+        <item name="tiaBg">#07182B</item>
+        <item name="tiaSurface">#0D2842</item>
+        <item name="tiaSurface2">#143757</item>
+        <item name="tiaStroke">#1F4A73</item>
+        <item name="tiaText">#EAF4FF</item>
+        <item name="tiaMuted">#8FB0CC</item>
+        <item name="tiaAccent">#22D3EE</item>
+        <item name="tiaOnAccent">#00222B</item>
+        <item name="android:windowBackground">#07182B</item>
+        <item name="android:statusBarColor">#07182B</item>
+        <item name="android:navigationBarColor">#07182B</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="colorAccent">#22D3EE</item>
+        <item name="colorPrimary">#22D3EE</item>
+        <item name="colorPrimaryDark">#07182B</item>
+        <item name="preferenceTheme">@style/PreferenceThemeOverlay</item>
+    </style>
+    <style name="Theme.TiaSavane" parent="Theme.AppCompat.NoActionBar">
+        <item name="tiaBg">#1F1409</item>
+        <item name="tiaSurface">#2E1E0F</item>
+        <item name="tiaSurface2">#3F2A15</item>
+        <item name="tiaStroke">#5A3E20</item>
+        <item name="tiaText">#FFF3E0</item>
+        <item name="tiaMuted">#C9AE8A</item>
+        <item name="tiaAccent">#F2A33A</item>
+        <item name="tiaOnAccent">#2A1600</item>
+        <item name="android:windowBackground">#1F1409</item>
+        <item name="android:statusBarColor">#1F1409</item>
+        <item name="android:navigationBarColor">#1F1409</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="colorAccent">#F2A33A</item>
+        <item name="colorPrimary">#F2A33A</item>
+        <item name="colorPrimaryDark">#1F1409</item>
+        <item name="preferenceTheme">@style/PreferenceThemeOverlay</item>
+    </style>
+    <style name="Theme.TiaClair" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="tiaBg">#FFFFFF</item>
+        <item name="tiaSurface">#F3F7F4</item>
+        <item name="tiaSurface2">#E3ECE6</item>
+        <item name="tiaStroke">#D5E0D9</item>
+        <item name="tiaText">#10241A</item>
+        <item name="tiaMuted">#5B6E63</item>
+        <item name="tiaAccent">#F77F00</item>
+        <item name="tiaOnAccent">#1A0E00</item>
+        <item name="android:windowBackground">#FFFFFF</item>
+        <item name="android:statusBarColor">#FFFFFF</item>
+        <item name="android:navigationBarColor">#FFFFFF</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="colorAccent">#F77F00</item>
+        <item name="colorPrimary">#F77F00</item>
+        <item name="colorPrimaryDark">#FFFFFF</item>
+        <item name="preferenceTheme">@style/PreferenceThemeOverlay</item>
     </style>
 </resources>
